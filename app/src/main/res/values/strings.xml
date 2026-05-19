@@ -1,0 +1,105 @@
+<resources>
+    <string name="app_name">AppSourciingM</string>
+    <string name="sii_logo_desc">SII Logo</string>
+    <string name="app_title">AppSourcing</string>
+    <string name="app_subtitle">developing a digital &amp; sustainable world together</string>
+    <string name="label_email">Email</string>
+    <string name="placeholder_email">votre@sii-maroc.com</string>
+    <string name="email_icon_desc">Email Icon</string>
+    <string name="label_password">Mot de passe</string>
+    <string name="lock_icon_desc">Lock Icon</string>
+    <string name="help_icon_desc">Help Icon</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="help_text">Besoin d\'aide ? Contactez votre administrateur</string>
+    <string name="footer_text">© 2026 SII Maroc</string>
+    <string name="password_visibility_desc">Afficher ou masquer le mot de passe</string>
+    <string name="login_success">Succès de la connexion</string>
+    <string name="login_error">Erreur lors de la connexion</string>
+
+    <!-- Accueil / Dashboard -->
+    <string name="dashboard_title">Accueil</string>
+    <string name="welcome_message">Bienvenue 👋</string>
+    <string name="user_role_rh">Responsable RH - SII Maroc</string>
+    <string name="dashboard_subtitle">Gérez vos recrutements efficacement</string>
+    <string name="label_quick_actions">Actions rapides</string>
+    <string name="label_recent_activity">Activité récente</string>
+    <string name="label_last_update">Dernière mise à jour</string>
+    <string name="label_in_progress">En cours</string>
+    <string name="label_props">PROPS</string>
+    <string name="label_needs_subtitle">%1$s ouverts</string>
+    <string name="label_candidates_subtitle">%1$s actifs</string>
+    <string name="label_props_subtitle">%1$s en cours</string>
+    <string name="label_scanner_subtitle">Extraire infos</string>
+
+    <!-- Besoin Screen -->
+    <string name="Besoins_title">Besoins</string>
+    <string name="Bare_recherche_besoins">Rechercher un besoin...</string>
+    <string name="Acceuil_title">Accueil</string>
+    <string name="back_button">Retour</string>
+    <string name="add_button_desc">Ajouter un besoin</string>
+    <string name="no_needs_found">Aucun besoin trouvé</string>
+    <string name="priority_label">Priorité: %1$s</string>
+    <string name="date_label">Date: %1$s</string>
+    <string name="status_unknown">Inconnu</string>
+
+    <!-- Besoin Form -->
+    <string name="create_need_title">Créer un besoin</string>
+    <string name="label_libelle">LIBELLE</string>
+    <string name="label_projet">PROJET</string>
+    <string name="label_owner_rm">OWNER RM</string>
+    <string name="label_creation_date">Date de création</string>
+    <string name="label_site">SITE</string>
+    <string name="label_experience">EXPERIENCE</string>
+    <string name="placeholder_experience">EX : 2 ans/ Junior / 3-5 ans</string>
+    <string name="label_pru">PRU</string>
+    <string name="label_priority">PRIORITE</string>
+    <string name="label_status">STATUT</string>
+    <string name="label_precisions">Précisions</string>
+    <string name="btn_save_need">ENREGISTRER LE BESOIN</string>
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_cancel">Annuler</string>
+
+    <!-- Candidats Screen -->
+    <string name="candidats_title">Candidats</string>
+    <string name="search_candidat_placeholder">Rechercher un candidat...</string>
+    <string name="no_candidats_found">Aucun candidat trouvé</string>
+    <string name="experience_label">Expérience: %1$s</string>
+    <string name="pru_label">%1$s DH</string>
+    <string name="btn_galaxy">Galaxy</string>
+    <string name="add_candidate_desc">Ajouter un candidat</string>
+    <string name="status_dispo">Dispo</string>
+    <string name="status_soon">Bientôt</string>
+
+    <!-- Candidat Form -->
+    <string name="create_candidat_title">Créer un candidat</string>
+    <string name="label_firstname">Prénom</string>
+    <string name="label_lastname">Nom</string>
+    <string name="label_profil">Profil</string>
+    <string name="label_availability">Disponibilité</string>
+    <string name="label_links_docs">Liens &amp; Documents</string>
+    <string name="btn_add_link">Ajouter un lien</string>
+    <string name="label_link_title">Libellé</string>
+    <string name="label_link_url">Lien/URL</string>
+    <string name="placeholder_links">CV, LinkedIn, Portfolio...</string>
+    <string name="btn_save_candidat">ENREGISTRER LE CANDIDAT</string>
+
+    <!-- Propositions Screen -->
+    <string name="proposals_title">Propositions</string>
+    <string name="search_proposal_placeholder">Rechercher une proposition...</string>
+    <string name="no_proposals_found">Aucune proposition trouvée</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_needs">Besoins</string>
+    <string name="nav_candidates">Candidats</string>
+    <string name="nav_proposals">Propositions</string>
+
+    <!-- Scanning Screen -->
+    <string name="scanner_cv_title">Scanner CV</string>
+    <string name="back_to_home_desc">Retour à l\'accueil</string>
+    <string name="importer_cv_title">Importer CV</string>
+    <string name="upload_cv_desc">Upload des CV candidats</string>
+    <string name="importer_cv_btn">Importer CV</string>
+    <string name="open_camera_desc">Ouvrir caméra pour scanner un CV</string>
+    <string name="open_camera_btn">Ouvrir votre caméra pour scanner un CV</string>
+</resources>

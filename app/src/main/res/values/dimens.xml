@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Logo and Icons -->
+    <dimen name="logo_size">100dp</dimen>
+    <dimen name="logo_size_toolbar">40dp</dimen>
+    <dimen name="icon_size_small">24dp</dimen>
+    <dimen name="icon_size_medium">48dp</dimen>
+
+    <!-- Spacing -->
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="padding_medium">16dp</dimen>
+    <dimen name="padding_large">24dp</dimen>
+    <dimen name="padding_extra_large">32dp</dimen>
+    <dimen name="spacer_small">8dp</dimen>
+    <dimen name="spacer_medium">16dp</dimen>
+    <dimen name="spacer_large">20dp</dimen>
+
+    <!-- Shapes -->
+    <dimen name="rounded_corner_large">32dp</dimen>
+    <dimen name="rounded_corner_medium">12dp</dimen>
+
+    <!-- Inputs and Buttons -->
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="scanning_button_height">80dp</dimen>
+    <dimen name="max_width_button">320dp</dimen>
+    <dimen name="max_width_input">488dp</dimen>
+
+    <!-- Elevation -->
+    <dimen name="surface_elevation">8dp</dimen>
+</resources>
